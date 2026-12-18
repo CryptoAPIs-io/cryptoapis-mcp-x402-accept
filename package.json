@@ -1,7 +1,7 @@
 {
   "name": "@cryptoapis-io/mcp-x402-accept",
   "mcpName": "io.github.CryptoAPIs-io/mcp-x402-accept",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Self-hosted MCP proxy that puts an x402 paywall in front of an EXISTING MCP server — charge agents per tool call without changing the server's code.",
   "license": "MIT",
   "repository": {

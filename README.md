@@ -128,7 +128,10 @@ or, in code, [`@cryptoapis-io/x402-buyer-sdk/mcp`](https://www.npmjs.com/package
 
 ## Notes
 
-- Requires a CryptoAPIs API key with the **`X402_FACILITATOR`** feature.
+- Requires a CryptoAPIs API key with the **x402 product enabled**.
+- No plan is needed — each settlement's x402 fee is paid from this API key's Crypto Balance.
+  A settlement is refused when the balance can't cover it. Testnets are free, with a daily
+  settlement limit.
 - `"settle": false` verifies without settling — useful while wiring up, but advisory only: the buyer
   proved they *could* pay, not that they did. Never ship it.
 - Test end-to-end on **Base Sepolia** (`eip155:84532`) before charging real money.

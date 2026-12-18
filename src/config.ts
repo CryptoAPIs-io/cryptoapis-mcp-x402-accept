@@ -40,7 +40,7 @@ const UpstreamSchema = z.union([
 
 const ConfigSchema = z.object({
     upstream: UpstreamSchema,
-    apiKey: z.string().min(1).describe("CryptoAPIs key with the X402_FACILITATOR feature"),
+    apiKey: z.string().min(1).describe("CryptoAPIs key with the x402 product enabled"),
     payTo: z.string().min(1).describe("default receiving address for every priced tool"),
     baseUrl: z.string().url().optional().describe("facilitator base URL override (QA/local)"),
     settle: z.boolean().optional().describe("false = verify without settling. Advisory only; never ship it"),

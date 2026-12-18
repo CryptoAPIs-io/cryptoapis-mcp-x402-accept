@@ -74,6 +74,5 @@ no API key and no money — the challenge is emitted before any facilitator call
 
 ## Status
 
-Built + end-to-end tested, **not yet published**. Requires a CryptoAPIs key with the
-`X402_FACILITATOR` feature at runtime. Implements the x402 v2 MCP transport
-(`specs/transports-v2/mcp.md`).
+Built + end-to-end tested, **not yet published**. Requires a CryptoAPIs key with the x402 product
+enabled at runtime. Implements the x402 v2 MCP transport (`specs/transports-v2/mcp.md`).
